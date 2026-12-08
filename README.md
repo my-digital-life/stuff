@@ -22,3 +22,11 @@ df -h /
 ```text
 Filesystem                         Size  Used Avail Use% Mounted on
 /dev/mapper/ubuntu--vg-ubuntu--lv   58G  5.8G   50G  11% /
+```
+
+```
+ubuntu26@ubuntu26:~$ df -h /
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   58G  5.8G   50G  11% /
+ubuntu26@ubuntu26:~$ 
+```
