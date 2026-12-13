@@ -9,7 +9,7 @@ set -o verbose
 sudo timedatectl set-timezone "America/Toronto"
 
 # Upgrade
-sudo apt update && sudo apt -y dist-upgrade
+sudo apt update && sudo apt -y full-upgrade
 
 # install SSH
 sudo apt -y install ssh openssh-server
